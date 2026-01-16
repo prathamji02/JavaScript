@@ -1,0 +1,25 @@
+{
+  "name": "javascript",
+  "version": "1.0.0",
+  "description": "",
+  "main": "first.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "button": "cucumber-js features/first.feature --format @cucumber/pretty-formatter",
+    "dry" : "cucumber-js --dry-run",
+    "login":"cucumber-js --tags @login --format @cucumber/pretty-formatter",
+    "dyn":"cucumber-js --tags @dyn --format @cucumber/pretty-formatter"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.5.0",
+    "chai": "^6.2.2",
+    "chromedriver": "^143.0.4",
+    "selenium-webdriver": "^4.39.0"
+  },
+  "dependencies": {
+    "@cucumber/pretty-formatter": "^2.4.1"
+  }
+}
